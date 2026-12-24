@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An Auric Terra guide to Huangjing, traditional steaming and drying, and two ways to brew it at home.">
+  <title>Huangjing Guide | Auric Terra</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f8f3e9;
+      --ink: #242519;
+      --muted: #53594a;
+      --forest: #24382c;
+      --leaf: #4a6046;
+      --line: #cfc8b7;
+      --gold: #edc986;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 1.04rem/1.66 system-ui, sans-serif;
+    }
+    a { color: inherit; text-underline-offset: .24em; }
+    a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+    h1, h2, h3 {
+      margin: 0;
+      font: 400 1em/1.05 Georgia, serif;
+      text-wrap: balance;
+    }
+    h1 { font-size: clamp(3.25rem, 9vw, 7.4rem); }
+    h2 { font-size: clamp(2.35rem, 5vw, 4.25rem); }
+    h3 { font-size: 1.75rem; }
+    p { max-width: 65ch; }
+    .wrap { width: min(100% - 2.75rem, 69rem); margin-inline: auto; }
+    header, footer { padding-block: 1.3rem; }
+    .bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .5rem 1.5rem; }
+    .brand {
+      font: 700 .86rem/1.6 system-ui, sans-serif;
+      letter-spacing: .18em;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1.3rem; font-size: .9rem; }
+    nav a { text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero { background: var(--forest); color: var(--paper); }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr 1fr; min-height: 32rem; }
+    .hero-copy { align-self: center; padding-block: 4.5rem; padding-right: 2rem; }
+    .hero-copy [lang=zh] {
+      display: block;
+      margin-bottom: .45rem;
+      color: var(--gold);
+      font: 400 1.3rem/1.5 Georgia, "Noto Serif CJK SC", serif;
+      letter-spacing: .18em;
+    }
+    .hero-copy p { color: #ede8d9; max-width: 35ch; margin-block: 1.1rem 1.8rem; }
+    .cta {
+      display: inline-block;
+      padding: .6rem .95rem;
+      border: 1px solid var(--gold);
+      border-radius: 2px;
+      color: var(--gold);
+      text-decoration: none;
+    }
+    .cta:hover { background: var(--gold); color: var(--forest); }
+    .hero-photo { margin: 0; background: #1d2d23; min-height: 15rem; }
+    .hero-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 52%; }
+    .section { padding-block: clamp(3.1rem, 7vw, 6rem); }
+    .intro { display: grid; grid-template-columns: .85fr 1.15fr; gap: 1.2rem 3.5rem; }
+    .intro p:first-child { margin-top: 0; }
+    .intro p:last-child, .card ol, .section p:last-child { margin-bottom: 0; }
+    .brew { background: #e9ebde; }
+    .methods { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1.7rem; }
+    .card { border: 1px solid #b8c0ac; padding: clamp(1.2rem, 3vw, 2rem); background: #f4f4ea; }
+    .card ol { padding-left: 1.4rem; }
+    .card li + li { margin-top: .6rem; }
+    .note, footer { color: var(--muted); font-size: .9rem; }
+    footer { border-top: 1px solid var(--line); }
+    @media (max-width: 700px) {
+      .hero-grid, .intro, .methods { grid-template-columns: 1fr; }
+      .hero-copy { padding: 3.4rem 0 2.5rem; }
+      .hero-photo { aspect-ratio: 4 / 3; margin-inline: -1.375rem; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">Auric Terra</a>
+      <nav aria-label="Guide">
+        <a href="#ingredient">The ingredient</a>
+        <a href="#brew">How to brew</a>
+        <a href="#references">References</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span lang="zh">黄精</span>
+          <h1 id="title">Huangjing</h1>
+          <p>A guide to the Chinese botanical, its steaming and drying tradition, and two ways to make a cup at home.</p>
+          <a class="cta" href="#brew">Explore the brewing guide</a>
+        </div>
+        <figure class="hero-photo">
+          <img src="https://auricterra.com/cdn/shop/t/9/assets/auric-teapot.jpg?v=82205979973112441731793599900"
+               alt="Huangjing tea being poured from a glass teapot"
+               referrerpolicy="no-referrer">
+        </figure>
+      </div>
+    </section>
+    <section class="section wrap intro" id="ingredient">
+      <h2>What is Huangjing?</h2>
+      <div>
+        <p>Huangjing is the Chinese name for the rhizomes of certain <i>Polygonatum</i> species. A rhizome is an underground stem. Huangjing has a history of culinary use in China, including preparation as an herbal infusion.</p>
+        <p>Auric Terra’s Huangjing is made from dried <i>Polygonatum cyrtonema</i> rhizome. The rhizome goes through traditional steaming and drying before it is prepared for brewing. The Jiuhua selection uses Huangjing from the Jiuhua Mountain area in Anhui, China.</p>
+      </div>
+    </section>
+    <section class="section brew" id="brew">
+      <div class="wrap">
+        <h2>Two ways to brew</h2>
+        <p>For one 10 g portion, use 16–20 fl oz (about 475–590 mL) of water. Open the sachet and use only the Huangjing pieces.</p>
+        <div class="methods">
+          <article class="card">
+            <h3>Steep in a teapot</h3>
+            <ol>
+              <li>Place the pieces in a teapot or infuser.</li>
+              <li>Pour in hot water and start with a 5–10 minute steep. Let it sit longer if you prefer a fuller flavor.</li>
+              <li>Strain into a cup. Add fresh hot water to steep the pieces again.</li>
+            </ol>
+          </article>
+          <article class="card">
+            <h3>Simmer on the stove</h3>
+            <ol>
+              <li>Add the pieces and water to a stovetop-safe saucepan.</li>
+              <li>Bring to a boil, then lower the heat. Keep the pieces covered with water and taste as the aroma develops.</li>
+              <li>Strain into a cup when the flavor suits you.</li>
+            </ol>
+          </article>
+        </div>
+        <p class="note">Discard the wrapper before brewing.</p>
+      </div>
+    </section>
+    <section class="section wrap intro" id="references">
+      <h2>References</h2>
+      <ul>
+        <li><a href="https://doi.org/10.1002/fft2.231">Review of Huangjing’s culinary history and processing</a></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11279242/">Research on the composition of Huangjing beverages</a></li>
+        <li><a href="https://auricterra.com/#at-brew-template--27963330887900__auric_home">Auric Terra brewing guide</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap bar"><span>Auric Terra LLC</span><a href="#top">Back to top</a></div>
+  </footer>
+</body>
+</html>
